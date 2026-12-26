@@ -19,11 +19,11 @@
 		"node": ">=22"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
-		"@cloudflare/vitest-plugin": "1.9.2",
-		"@cloudflare/workers-types": "5.20261125.1",
-		"typescript": "7.0.2",
-		"vitest": "5.1.1",
-		"wrangler": "4.168.0"
+		"@biomejs/biome": "2.6.12",
+		"@cloudflare/vitest-plugin": "1.13.2",
+		"@cloudflare/workers-types": "5.20261217.1",
+		"typescript": "7.1.2",
+		"vitest": "5.1.2",
+		"wrangler": "4.177.0"
 	}
 }
